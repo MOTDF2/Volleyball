@@ -1,4 +1,6 @@
 // ui.js – Menüs, Steuerung, Hauptschleife
+// App-Version: bei jeder Auslieferung erhöhen, gleich wie CACHE_NAME in sw.js (bombenvb-v<APP_VERSION>)
+const APP_VERSION=5;
 
 // ================= Steuerung =================
 function setControlsMode(two){const c=$('controls');c.classList.toggle('two',two);c.classList.toggle('one',!two);}
@@ -121,7 +123,7 @@ $('board').addEventListener('click',e=>{const b=e.target.closest('button[data-pi
 $('bRename').addEventListener('click',()=>{const v=$('profNameIn').value.trim().slice(0,16);if(v){prof().name=v;saveData();refreshMenu();}});
 $('bNewProf').addEventListener('click',()=>{const v=$('newProfIn').value.trim().slice(0,16)||`Spieler ${profiles.list.length+1}`;
   profiles.list.push(defProfile(v));profiles.cur=profiles.list.length-1;$('newProfIn').value='';saveData();rebuildP();setEnv(sel.arena,'sonne','classic');refreshMenu();});
-function renderOpt(){$('optEco').checked=settings.eco;$('optVib').checked=settings.vib;$('optMusic').checked=settings.music;$('optSound').checked=settings.sound;}
+function renderOpt(){$('appVer').textContent=`Version ${APP_VERSION}`;$('optEco').checked=settings.eco;$('optVib').checked=settings.vib;$('optMusic').checked=settings.music;$('optSound').checked=settings.sound;}
 $('optEco').addEventListener('change',e=>{settings.eco=e.target.checked;RES=settings.eco?1:1.75;resize();saveData();});
 $('optVib').addEventListener('change',e=>{settings.vib=e.target.checked;saveData();vib(40);});
 $('optMusic').addEventListener('change',e=>{unlockAudio();setMusic(e.target.checked);saveData();});
@@ -134,7 +136,7 @@ function loop(now){const rdt=Math.min(.033,(now-last)/1000);last=now;let dt=rdt;
   renderScene(env,eye,tgt,time,torchPos,arena.torch*torchFlick,boomArr);updateOverlay();requestAnimationFrame(loop);}
 RES=settings.eco?1:1.75;resize();$('bMute').textContent=settings.sound?'🔊':'🔇';$('bMusic').classList.toggle('off',!settings.music);
 openMenu('play');requestAnimationFrame(loop);
-// Offline-App: Service Worker nur ausserhalb von claude.ai (z. B. GitHub Pages)
-try{if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&window.self===window.top&&!/claude\.(ai|site)|claudeusercontent/.test(location.hostname))
+// Offline-App: Service Worker (GitHub Pages bzw. localhost zum Testen)
+try{if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))
   navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}
 window.__dbg={P,get A(){return A;},bombs,INP,get state(){return state;},startMode,prepareMatch,scorePoint,koHit,spawnPU,get mode(){return mode;},prof,openMenu};
