@@ -74,7 +74,7 @@
 **Aktionen**
 - Hechtsprung: 0,3 s mit 12 m/s, danach 1,6 s Abklingzeit (die ersten 0,4 s davon langsamer). Ohne Richtung: dorthin, wo die Bombe landet. Fangradius beim Hechten +0,3 m. Boss hechtet nicht.
 - Kracher: 3 Fänge in Folge → nächster Wurf fliegt mit 1,5-fachem Tempo. Zähler wird nach jedem Punkt zurückgesetzt.
-- Mega-Sprung (nur menschliche Spieler, nie die KI): nach 10 Fängen im Match (Zähler bleibt über Punkte hinweg). Bombe halten und «Mega» drücken → Sprung 4,2 m hoch, Schuss gerade nach unten auf den Gegner mit 13 m/s (bewusst nur etwas schneller als ein normaler Wurf, auf Wunsch reduziert von 24 m/s). Nicht fangbar.
+- Mega-Sprung (nur menschliche Spieler, nie die KI): nach 10 Fängen im Match (Zähler bleibt über Punkte hinweg). Bombe halten und «Mega» drücken → Sprung 4,2 m hoch, Schuss schräg nach unten auf die erwartete Position des Gegners (0,15 s vorausberechnet) mit 13 m/s (bewusst nur etwas schneller als ein normaler Wurf, auf Wunsch reduziert von 24 m/s). Nicht fangbar.
   - Treffer (Abstand < Trefferradius) = K.O.: Gegner fliegt ins Meer, Match sofort gewonnen. Schild verhindert den K.O.
   - Kein Treffer, Landung auf Gegnerseite = Gegner verliert 1 Leben.
 
