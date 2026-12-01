@@ -74,7 +74,7 @@
 **Aktionen**
 - Hechtsprung: 0,3 s mit 12 m/s, danach 1,6 s Abklingzeit (die ersten 0,4 s davon langsamer). Ohne Richtung: dorthin, wo die Bombe landet. Fangradius beim Hechten +0,3 m. Boss hechtet nicht.
 - Kracher: 3 Fänge in Folge → nächster Wurf fliegt mit 1,5-fachem Tempo. Zähler wird nach jedem Punkt zurückgesetzt.
-- Mega-Sprung (nur menschliche Spieler, nie die KI): nach 10 Fängen im Match (Zähler bleibt über Punkte hinweg). Bombe halten und «Mega» drücken → Sprung 4,2 m hoch, Schuss gerade nach unten auf den Gegner mit 13 m/s (bewusst nur etwas schneller als ein normaler Wurf, auf Wunsch reduziert von 24 m/s). Nicht fangbar.
+- Mega-Sprung (nur menschliche Spieler, nie die KI): nach 10 Fängen im Match (Zähler bleibt über Punkte hinweg). Bombe halten und «Mega» drücken → Sprung 4,2 m hoch, Schuss schräg nach unten auf die erwartete Position des Gegners (0,15 s vorausberechnet) mit 13 m/s (bewusst nur etwas schneller als ein normaler Wurf, auf Wunsch reduziert von 24 m/s). Nicht fangbar.
   - Treffer (Abstand < Trefferradius) = K.O.: Gegner fliegt ins Meer, Match sofort gewonnen. Schild verhindert den K.O.
   - Kein Treffer, Landung auf Gegnerseite = Gegner verliert 1 Leben.
 
@@ -112,7 +112,7 @@
 - Pointer Events für Joystick/Knöpfe (`setPointerCapture`), Mehrfinger-Bedienung für 2 Spieler.
 
 ## Offene Punkte und Einschränkungen
-- iPhone-Problem (Knöpfe nicht antippbar, Bild zu weit oben) ist gelöst (Menüs als normale Seite). Umstellung der Statusleiste auf `default` und der Höhenmessung (Version 5) auf dem echten Gerät noch nicht bestätigt.
+- iPhone-Problem (Knöpfe nicht antippbar, Bild zu weit oben) ist gelöst (Menüs als normale Seite). Statusleiste `default` und Höhenmessung (Version 5) auf dem echten iPhone bestätigt (Statusleiste, Bildlage, Menüs ok).
 - Kein Backup/Export der Spielstände; Löschen der App löscht alles.
 - Vibration nur auf Android (iPhone unterstützt `navigator.vibrate` nicht).
 - Leistung auf älteren Handys ungetestet; Sparmodus vorhanden (Auflösung 1×, weniger Partikel, halb so viele Zuschauer).
