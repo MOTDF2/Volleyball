@@ -112,7 +112,7 @@
 - Pointer Events für Joystick/Knöpfe (`setPointerCapture`), Mehrfinger-Bedienung für 2 Spieler.
 
 ## Offene Punkte und Einschränkungen
-- iPhone-Problem (Knöpfe nicht antippbar, Bild zu weit oben) ist gelöst (Menüs als normale Seite). Umstellung der Statusleiste auf `default` und der Höhenmessung (Version 5) auf dem echten Gerät noch nicht bestätigt.
+- iPhone-Problem (Knöpfe nicht antippbar, Bild zu weit oben) ist gelöst (Menüs als normale Seite). Statusleiste `default` und Höhenmessung (Version 5) auf dem echten iPhone bestätigt (Statusleiste, Bildlage, Menüs ok).
 - Kein Backup/Export der Spielstände; Löschen der App löscht alles.
 - Vibration nur auf Android (iPhone unterstützt `navigator.vibrate` nicht).
 - Leistung auf älteren Handys ungetestet; Sparmodus vorhanden (Auflösung 1×, weniger Partikel, halb so viele Zuschauer).
